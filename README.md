@@ -8,6 +8,8 @@ consumption, request statistics, and event loop activity.
 The module integrates easily with Node.js and provides a live dashboard
 using Socket.IO and charts.
 
+[A Complete Guide to Create a Backend Resource Utilization Monitor in NodeJs.](https://www.sevensquaretech.com/how-to-monitor-backend-resources-nodejs-github-code/)
+
 ---
 
 Features
